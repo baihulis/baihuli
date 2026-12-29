@@ -1,10 +1,10 @@
 # 白狐狸 · Baihuli
 
-[在线体验](https://baihuli.cn/) · [下载主题 ZIP](https://github.com/baihulis/baihuli/releases/download/v1.0.0-rc.2/baihuli-1.0.0-rc.2.zip) · [版本记录](https://github.com/baihulis/baihuli/releases) · [反馈问题](https://github.com/baihulis/baihuli/issues)
+[在线体验](https://baihuli.cn/) · [下载主题 ZIP](https://github.com/baihulis/baihuli/releases/download/v1.0.0/baihuli-1.0.0.zip) · [版本记录](https://github.com/baihulis/baihuli/releases) · [反馈问题](https://github.com/baihulis/baihuli/issues)
 
 白狐狸是一款独立的 WordPress 经典主题。打开首页先看到全屏封面，向下滚动进入文章列表。你可以在后台分别设置日间和夜间背景，也可以只用内置渐变。无需父主题。
 
-**WordPress 6.0+**　·　**PHP 8.0+**　·　**GPL-2.0-or-later**　·　**v1.0.0-rc.2 预发布**
+**WordPress 6.0+**　·　**PHP 8.0+**　·　**GPL-2.0-or-later**　·　**v1.0.0 正式版**
 
 | 日间 · 首页封面 | 夜间 · 首页封面 |
 | :---: | :---: |
@@ -23,7 +23,7 @@
 
 ## 安装与升级
 
-1. 在 [Releases](https://github.com/baihulis/baihuli/releases) 展开 **Assets**，下载 **baihuli-1.0.0-rc.2.zip**。这是候选版本，建议先在测试站验证。
+1. 在 [Releases](https://github.com/baihulis/baihuli/releases) 展开 **Assets**，下载 **baihuli-1.0.0.zip**。建议先在测试站验证。
 2. 在 WordPress 后台打开「外观 → 主题 → 安装主题 → 上传主题」，直接上传 ZIP 并启用。
 3. 打开「白狐狸主题」，设置首页、背景和导航，保存后用访客窗口检查效果。
 
