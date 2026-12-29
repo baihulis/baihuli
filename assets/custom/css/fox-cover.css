@@ -1,0 +1,81 @@
+.bf-cover {display:none}
+html.fox-enabled.is-home #banner {min-height:max(480px,100svh);position:relative;isolation:isolate}
+html.is-home .bf-cover {
+ position:relative;padding:84px 12px;min-height:max(480px,100svh);display:grid;place-items:center;
+ color:white;text-align:center;font-family:Georgia,"Songti SC","STSong",SimSun,serif;
+ background:radial-gradient(ellipse 56% 60% at 50% 52%,#172a4654,transparent 90%);
+}
+html.darkmode.is-home .bf-cover {background:linear-gradient(#10153326,#12193950,#10153318)}
+.bf-profile {transform:translateY(-1.8svh);text-shadow:0 1px 4px #14233eaa,0 3px 14px #12254075}
+.bf-avatar {width:clamp(76px,13svh,118px);aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 4px 6px #17284430)}
+.bf-profile {min-width:0;max-width:min(94vw,760px);overflow-wrap:anywhere}
+html.fox-enabled .bf-profile h1 {color:inherit}
+.bf-verse {white-space:pre-line}
+.bf-untyped {color:transparent;text-shadow:none;position:relative}
+.bf-untyped:before {content:"";position:absolute;top:0;left:0;height:1em;border-left:2px solid var(--bf-caret,white);animation:bf-cursor .8s steps(2) infinite}
+@keyframes bf-cursor {50%{opacity:0}}
+html .bf-profile h1 {margin:clamp(12px,2.8svh,32px) 0 0;font:normal clamp(40px,6.8svh,64px)/1.2 "STSong",SimSun,serif;letter-spacing:.12em;text-indent:.12em;color:white}
+.bf-cover p {color:inherit;margin:0}
+.bf-cover .bf-signature {font:italic clamp(15px,2.1svh,19px)/1.6 Georgia,serif;margin-top:1.35svh;letter-spacing:.03em}
+.bf-cover .bf-verse {font-size:clamp(16px,2.55svh,22px);line-height:2.1;letter-spacing:.09em;margin-top:clamp(22px,5svh,58px)}
+.bf-cover button,.bf-cover .bf-links a {display:inline-flex;align-items:center;justify-content:center;border:0;padding:0;background:none;font:inherit;color:inherit;text-shadow:inherit;cursor:pointer;text-decoration:none}
+.bf-links {display:flex;justify-content:center;align-items:center;margin-top:clamp(20px,4.6svh,54px);font-size:clamp(17px,2.6svh,22px)}
+.bf-links>* {max-width:100%;overflow-wrap:anywhere;position:relative;min-height:44px;padding-inline:clamp(20px,2.4vw,42px)!important}
+.bf-links>*+*:before {content:"";position:absolute;left:0;height:.9em;width:1px;background:#ffffff99}
+.bf-links>*:after {content:"";position:absolute;bottom:0;width:1.3em;height:1px;background:white;transform:scaleX(0);transition:transform .2s}
+.bf-links>*:is(:hover,:focus-visible):after {transform:scaleX(1)}
+.bf-tools {display:flex;position:absolute;right:3.5%;top:2.6svh;gap:6px}
+.admin-bar .bf-tools {margin-top:46px}
+.bf-tools button {width:42px;height:42px;border-radius:50%}
+.bf-tools button:hover {background:#ffffff29}
+.bf-cover button svg {width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+html:not(.darkmode) .bf-sun,.darkmode .bf-moon {display:none}
+@media(max-width:560px){
+ .bf-links>* {padding-inline:3.6vw!important}
+ .bf-links {font-size:16px}
+ .bf-cover .bf-verse {font-size:min(4.5vw,18px);letter-spacing:.04em}
+ html .bf-profile h1 {font-size:42px}
+ .bf-avatar {width:88px}
+ .bf-cover {background-size:180% 100%!important;background-position:center!important}
+}
+@media(max-height:560px){
+ .bf-avatar {width:58px}
+ .bf-cover .bf-verse,.bf-links {margin-top:14px}
+}
+@media(prefers-reduced-motion:reduce){
+  .bf-links>*:after {transition:none}
+}
+@media(prefers-reduced-motion:reduce){.bf-untyped:before {animation:none}}
+
+/* Keep the click target stationary while the three chevrons move. */
+.cover-scroll-down.bf-arrow-flow {
+ width:64px;
+ height:80px;
+ bottom:clamp(4px,calc(50svh - 292px),92px);
+}
+.bf-arrow-flow i {
+ position:absolute;
+ inset:0 0 auto;
+ text-align:center;
+ font-size:48px;
+ line-height:40px;
+ color:#fff;
+ text-shadow:none;
+ pointer-events:none;
+ animation:bf-flow-down 3s linear infinite;
+}
+.bf-arrow-flow i:nth-child(2) {animation-delay:-2s}
+.bf-arrow-flow i:nth-child(3) {animation-delay:-1s}
+@keyframes bf-flow-down {
+ 0% {transform:translateY(0);opacity:0}
+ 50% {opacity:1}
+ 100% {transform:translateY(40px);opacity:0}
+}
+html.bf-past .bf-arrow-flow i,.bf-arrow-flow.hidden i {animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){
+ .bf-arrow-flow i{animation:none;top:20px}
+ .bf-arrow-flow i+i{display:none}
+}
+
+body:not(.bf-motion) .bf-arrow-flow i {animation:none;top:20px}
+body:not(.bf-motion) .bf-arrow-flow i+i {display:none}

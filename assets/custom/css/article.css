@@ -1,0 +1,104 @@
+.bf-reader {
+ --ink:#172941;--muted:#52667f;--blue:#185fc2;--rule:#617fa442;--tint:#e2eeff;
+ --paper:rgba(250,253,255,var(--bf-paper-day,.89));--edge:#ffffffcc;
+ display:grid;grid-template-columns:minmax(0,940px);justify-content:center;align-items:start;
+ margin:16px auto 26px;gap:clamp(16px,1.82vw,24px);padding-inline:5px;color:var(--ink);
+}
+.darkmode .bf-reader {--ink:#eef4ff;--muted:#c0cfe5;--blue:#91c6ff;--paper:rgba(16,30,53,var(--bf-paper-night,.93));--rule:#afc9ef40;--edge:#e0edff45}
+.darkmode .bf-reader {--tint:#203c60}
+.bf-reader.has-outline {grid-template-columns:minmax(0,1fr) clamp(226px,21vw,268px)}
+.bf-reader .bf-paper,.bf-outline {
+ background:var(--paper);border:1px solid var(--edge);box-shadow:0 7px 28px #12264b22;
+ backdrop-filter:blur(15px);border-radius:19px;min-width:0;margin:0;width:100%;
+}
+.bf-reader .bf-paper {padding:clamp(24px,3vw,38px) clamp(24px,3.7vw,48px)}
+.bf-reader header {padding-bottom:23px;border-bottom:1px solid var(--rule)}
+.bf-reader h1 {font-size:clamp(29px,3vw,38px);font-weight:750;line-height:1.4;margin-bottom:14px}
+.bf-reader .bf-details {display:flex;gap:9px clamp(14px,2vw,30px);flex-wrap:wrap;opacity:1;font-size:clamp(14px,1.12vw,17px);color:var(--muted)}
+.bf-reader .bf-details>* {display:inline-flex;flex-wrap:wrap;align-items:center;gap:7px;min-width:0;max-width:100%}
+.bf-reader .bf-details a {color:inherit}
+.bf-reader svg {width:1.16em;height:1.16em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bf-reader .bf-prose {font-size:var(--body-size,18px);line-height:var(--body-spacing,1.86);margin:24px 0 30px}
+.bf-prose>p:first-child {text-wrap:balance}
+.bf-prose>:first-child {margin-top:0}
+.bf-prose :is(h2,h3) {scroll-margin-top:calc(112px + var(--wp-admin--admin-bar--height,0px));font-weight:720;line-height:1.45;margin:1.5em 0 .65em}
+.bf-prose h2 {font-size:1.4em;overflow:hidden;margin:1.05em 0 .52em;line-height:1.55}
+.bf-heading_rule h2:after {content:"";display:inline-block;width:78%;margin-right:-80%;margin-left:16px;vertical-align:middle;height:1px;background:linear-gradient(90deg,#7ba7de88,transparent)}
+.bf-prose [data-number]:before {content:attr(data-number);color:var(--blue);margin-right:.58em;font-variant-numeric:tabular-nums}
+.bf-prose h2[data-number]:before {display:inline-block;box-sizing:border-box;font:bold .7em/1.8 Consolas,monospace;vertical-align:.1em;text-align:center;min-width:1.94em;padding:0 .28em;margin-right:.7em;color:white;background:linear-gradient(135deg,#3588ee,#1959bb);border-radius:8px;box-shadow:0 2px 5px #1b66cd21}
+.bf-prose h3 {font-size:1.17em}
+.bf-prose :not(pre)>code {font-size:.91em;background:#7393be24;padding:2px 5px;border-radius:4px}
+.bf-inline_code :not(pre)>code {font:.94em Consolas,monospace;color:var(--blue);background:var(--tint);border-radius:5px;padding:2px 6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.bf-table-wrap{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:thin;border:1px solid var(--rule);border-radius:10px;margin:18px 0}
+.bf-reader .bf-table-wrap table{display:table;width:100%;border:0;margin:0;border-collapse:separate;border-spacing:0;font-size:.9em;text-align:left}
+.bf-reader .bf-table-wrap :is(th,td){border:0;padding:9px 18px;line-height:1.86;min-width:7em}
+.bf-reader .bf-table-wrap :is(th,td):not(:last-child){border-right:1px solid var(--rule)}
+.bf-reader .bf-table-wrap tr:not(:last-child)>*,.bf-reader .bf-table-wrap thead tr>*{border-bottom:1px solid var(--rule)}
+.bf-reader .bf-table-wrap th{background:var(--tint);text-align:inherit}
+.bf-reader .bf-table-wrap tbody tr:nth-child(even){background:#7899bf0e}
+.bf-reader .bf-table-wrap td code{white-space:nowrap}
+.bf-reader .bf-table-wrap td:not(:first-child) code{padding:0;background:none;color:var(--muted);font-size:1em}
+.bf-outline {position:sticky;top:calc(96px + var(--wp-admin--admin-bar--height,0px));padding:clamp(18px,1.7vw,28px)}
+.bf-outline summary {cursor:pointer;display:flex;align-items:center;gap:10px;font-size:20px;font-weight:700}
+.bf-outline summary::-webkit-details-marker {display:none}
+.bf-outline summary svg,.bf-status span{color:var(--blue)}
+.bf-outline nav {position:relative;margin:18px 0 22px;max-height:max(120px,calc(100dvh - 320px));overflow:auto;scrollbar-width:thin}
+.bf-outline a {display:block;color:var(--muted);line-height:1.65;padding:8px 12px;border-left:2px solid var(--rule);overflow-wrap:anywhere}
+.bf-outline a.sub {padding-left:25px;font-size:.9em}
+.bf-outline a[data-index]:before{content:attr(data-index);font:.94em Consolas,monospace;margin-right:1em}
+.bf-outline a:is([aria-current],:hover) {color:var(--blue);background:var(--tint);border-color:var(--blue);border-radius:0 8px 8px 0}
+.bf-outline a[aria-current] {font-weight:700}
+.bf-status {border-top:1px solid var(--rule);padding-top:17px;font-size:14px;font-weight:550}
+.bf-outline details:not([open])+.bf-status {margin-top:15px}
+.bf-status span {float:right}
+.bf-status progress {display:block;appearance:none;border:none;border-radius:8px;width:100%;height:8px;margin-top:11px;background:#718db737;overflow:hidden}
+.bf-status progress::-webkit-progress-bar {background:transparent}
+.bf-status progress::-webkit-progress-value {background:var(--blue);border-radius:8px}
+.bf-status progress::-moz-progress-bar {background:var(--blue)}
+.bf-snippet {margin:18px 0;overflow:hidden;border-radius:13px;color:#ecf3ff;background:#14243b;box-shadow:0 5px 14px #14243b14}
+.bf-codebar:before{content:"›_";font:bold 16px Consolas,monospace;margin-right:10px}
+.bf-codebar {display:flex;align-items:center;padding:6px 20px;min-height:40px;background:#223753;font:15px/1.55 Consolas,monospace;overflow-wrap:anywhere}
+.bf-codebar button{font:14px/1.55 system-ui,sans-serif;flex-shrink:0}
+.bf-codebar button:first-of-type{margin-left:auto}
+.bf-codebar button {display:flex;gap:9px;align-items:center;padding:2px 0}
+.bf-codebar button:before {content:"";width:10px;height:12px;border:1.5px solid;border-radius:2px;box-shadow:-3px -3px #253550,-4px -4px currentColor}
+.bf-codebar button:hover {color:#a6d9ff}
+.bf-paper .bf-snippet pre {border:0;border-radius:0;margin:0;background:transparent;white-space:pre;padding:16px 21px;tab-size:4}
+.bf-prose .wp-block-table .bf-table-wrap{margin:0}
+.bf-prose .bf-snippet .wp-block-code code{white-space:pre;overflow-wrap:normal}
+.bf-snippet pre code {font:inherit;color:inherit;white-space:pre;background:none;padding:0}
+.bf-paper .bf-snippet pre,.bf-numbered>span{font:17px/1.7 Consolas,monospace}
+.bf-numbered{display:flex;align-items:stretch}
+.bf-numbered>span{user-select:none;white-space:pre;color:#94abc9;margin:16px 0;padding:0 17px;text-align:right;border-right:1px solid #425774}
+.bf-numbered pre{flex:1;min-width:0}
+.bf-snippet :is(.hljs-comment,.hljs-quote) {color:#96b1ce}
+.bf-snippet :is(.hljs-keyword,.hljs-variable,.hljs-attr,.hljs-number,.hljs-literal) {color:#83c6ff}
+.bf-snippet :is(.hljs-title,.hljs-built_in,.hljs-name) {color:#ffda85}
+.bf-snippet :is(.hljs-string,.hljs-regexp) {color:#a5e7da}
+.admin-bar .bf-outline {top:130px}
+.admin-bar .bf-prose :is(h2,h3) {scroll-margin-top:146px}
+@media(max-width:820px){
+ .bf-reader.has-outline {grid-template-columns:minmax(0,1fr)}
+ .bf-outline {position:static;grid-row:1;padding:14px 20px}
+ .bf-outline summary {font-size:16px}
+ .bf-outline summary:after {content:"＋";margin-left:auto}
+ .bf-outline details[open] summary:after {content:"−"}
+ .bf-outline nav {max-height:36svh}
+ .bf-outline details:not([open])+.bf-status {display:none}
+ .bf-reader .bf-paper {padding:22px 18px}
+ .bf-reader h1 {font-size:25px}
+ .bf-reader .bf-details {font-size:13px}
+ .bf-reader .bf-prose {margin-top:18px;font-size:min(var(--body-size),17px)}
+ .bf-paper .bf-snippet pre {font-size:14px;padding:14px 12px}
+ .bf-numbered>span{font-size:14px;margin:14px 0;padding:0 10px}
+ .bf-codebar{padding-inline:12px}
+ .bf-reader .bf-table-wrap :is(th,td){padding:8px 12px;min-width:10em}
+ .bf-reader .bf-table-wrap :is(th,td):first-child{min-width:5em}
+ .bf-reader{margin-top:4px}
+}
+@media(max-width:680px){
+ html:not(.is-home) body.single-post #content {padding-top:72px}
+}
+
+.bf-outline a,.bf-reader .post-navigation a {overflow-wrap:anywhere}
+.bf-table-wrap:focus-visible,.bf-prose pre:focus-visible {outline:2px solid var(--blue);outline-offset:2px}

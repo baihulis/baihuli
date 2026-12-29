@@ -1,0 +1,41 @@
+#footer.bf-footer {
+    float:none;
+    padding:20px 16px;
+    margin:0 0 20px;
+    border:1px solid #ffffffa6;
+    border-radius:17px;
+    background:rgba(250,252,255,.63);
+    backdrop-filter:blur(12px);
+    box-shadow:0 6px 24px #10234219;
+    color:#152c4c;
+}
+html.darkmode #footer.bf-footer {
+    background:rgba(15,27,49,.76)!important;
+    border-color:#ffffff42;
+    color:#edf5ff;
+}
+#footer.bf-footer a {color:inherit}
+#footer.bf-footer a:hover {text-decoration:underline}
+.bf-uptime,.bf-credits {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:0 10px;
+}
+.bf-uptime {font-weight:500;letter-spacing:.03em;margin-bottom:6px}
+.bf-uptime [role=timer] {font-variant-numeric:tabular-nums;white-space:nowrap}
+.bf-uptime::before,.bf-uptime::after {
+    content:"✧";
+    color:inherit;
+    opacity:.76;
+    font-size:18px;
+}
+.bf-credits {font-size:13px;opacity:.85;overflow-wrap:anywhere}
+.bf-credits>div+div::before {content:"·";padding-right:10px}
+@media(max-width:540px){
+    #footer.bf-footer {padding:16px 10px}
+    .bf-uptime {flex-direction:column;gap:2px;font-size:15px}
+    .bf-uptime::before,.bf-uptime::after,.bf-credits>div+div::before {display:none}
+    .bf-credits {flex-direction:column;font-size:12px}
+}

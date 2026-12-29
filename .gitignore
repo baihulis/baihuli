@@ -1,0 +1,13 @@
+*.json
+*.zip
+*.sql
+*.log
+*.bak
+.env*
+.local/
+private/
+uploads/
+wp-config.php
+node_modules/
+.DS_Store
+Thumbs.db

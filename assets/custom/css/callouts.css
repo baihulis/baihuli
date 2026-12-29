@@ -1,0 +1,20 @@
+p.is-style-bf-info{--tone:213;--label:"ⓘ  提示"}
+p.is-style-bf-note{--tone:34;--label:"⚠︎  注意"}
+p.is-style-bf-warning{--tone:355;--label:"⚠︎  警告"}
+p.is-style-bf-success{--tone:159;--label:"✓  成功"}
+p:is(.is-style-bf-info,.is-style-bf-note,.is-style-bf-warning,.is-style-bf-success){
+ --box-fill:hsl(var(--tone) 98% 94%);--box-edge:hsl(var(--tone) 84% 48%);
+ --box-text:hsl(var(--tone) 53% 27%);--box-label:hsl(var(--tone) 90% 33%);
+ margin:20px 0;border-left:4px solid var(--box-edge);border-radius:5px 10px 10px 5px;
+ padding:14px 18px;background:var(--box-fill);color:var(--box-text);font-size:.91em;line-height:1.82
+}
+p:is(.is-style-bf-info,.is-style-bf-note,.is-style-bf-warning,.is-style-bf-success)::before{
+ content:var(--label);color:var(--box-label);font-weight:700;white-space:nowrap;margin-right:.85em
+}
+.darkmode p:is(.is-style-bf-info,.is-style-bf-note,.is-style-bf-warning,.is-style-bf-success){
+ --box-fill:hsl(var(--tone) 50% 48% / .19);--box-edge:hsl(var(--tone) 82% 65%);
+ --box-text:hsl(var(--tone) 60% 89%);--box-label:hsl(var(--tone) 100% 78%)
+}
+@media(max-width:680px){
+ p:is(.is-style-bf-info,.is-style-bf-note,.is-style-bf-warning,.is-style-bf-success){padding:12px 14px}
+}

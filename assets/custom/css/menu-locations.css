@@ -1,0 +1,17 @@
+#menu-locations-table .bf-location-info{clear:both;padding-top:10px;max-width:560px;overflow-wrap:anywhere}
+#menu-locations-table .bf-location-info p{margin:0 0 5px;line-height:1.65;font-size:13px}
+.bf-location-state{--accent:#147653;margin:10px 0;padding:10px 14px;border-left:3px solid var(--accent);background:#eff8f4;border-radius:3px}
+.bf-location-state.is-custom{--accent:#135e96;background:#eff6fc}
+.bf-location-state.is-off{--accent:#50575e;background:#f0f0f1}
+.bf-location-state strong{color:var(--accent);display:block;font-weight:600}
+.bf-location-state strong:before{content:"";display:inline-block;width:7px;height:7px;margin:0 7px 2px 0;background:currentColor;border-radius:50%}
+#menu-locations-table .bf-location-state ul{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+#menu-locations-table .bf-location-state li{margin:0;background:white;border:1px solid #1d232719;border-radius:14px;padding:2px 10px;max-width:100%;box-sizing:border-box}
+#menu-locations-table .bf-location-state p{margin:6px 0 0}
+.bf-location-note{color:#855400}
+@media(max-width:600px){
+    #menu-locations-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+    #menu-locations-table,#menu-locations-table tbody,#menu-locations-table .menu-locations-row,#menu-locations-table td{display:block;width:100%;box-sizing:border-box}
+    #menu-locations-table .menu-location-menus{display:flow-root}
+    #locations-baihuli_footer{max-width:100%}
+}

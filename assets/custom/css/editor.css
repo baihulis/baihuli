@@ -1,0 +1,20 @@
+/* WordPress scopes this file to the editor canvas. */
+body {
+ color:#172941;
+ font-family:system-ui,"Microsoft YaHei",sans-serif;
+ font-size:var(--bf-writing-size,18px);
+ line-height:var(--bf-writing-spacing,1.86);
+ overflow-wrap:anywhere;
+}
+:where(.wp-block) {max-width:860px}
+:where(.wp-block[data-align="wide"]) {max-width:940px}
+:where(.wp-block[data-align="full"]) {max-width:none}
+h2,h3 {line-height:1.45;margin:1.5em 0 .65em;font-weight:720}
+h2 {font-size:1.4em}
+h3 {font-size:1.17em}
+blockquote {border-left:3px solid #629ed2;margin:1em 0;padding-left:1.4em}
+.wp-block-code {font:16px/1.7 Consolas,monospace;color:#ecf3ff;background:#14243b;border-radius:12px;padding:16px 20px}
+.wp-block-code code {font:inherit;color:inherit}
+.wp-block-table :is(th,td) {padding:9px 14px;border:1px solid #617fa442}
+.wp-block-table th {background:#e2eeff}
+figcaption {font-size:.85em;color:#52667f;text-align:center}
